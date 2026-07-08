@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bng-service-segment"
+version = "0.1.0"
+description = "BNG Service Segment with PW Port Binding resync integration"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["src"]
